@@ -1,4 +1,4 @@
-# Tourist Pressure Atlas
+# cityphotos
 
 A tool that classifies public geotagged photos into pictures taken by locals, by tourists or as unclear depending on the code classification rules. i plan to run this for more indian cities and explore the possibilities of tourist visitations and redirect them to non-touristy places, somewhere like a local gem rather than a tourist trap.
 
