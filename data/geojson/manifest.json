@@ -1,0 +1,205 @@
+{
+  "cities": [
+    {
+      "slug": "las-vegas",
+      "name": "Las Vegas",
+      "country": "USA",
+      "bbox": [
+        -115.2,
+        36.08,
+        -115.1,
+        36.22
+      ],
+      "center": [
+        -115.15,
+        36.15
+      ],
+      "local": 31,
+      "tourist": 334,
+      "unclear": 15,
+      "total": 380,
+      "tourist_pressure": 0.8789
+    },
+    {
+      "slug": "petra",
+      "name": "Petra",
+      "country": "Jordan",
+      "bbox": [
+        35.4,
+        30.28,
+        35.5,
+        30.38
+      ],
+      "center": [
+        35.45,
+        30.33
+      ],
+      "local": 26,
+      "tourist": 221,
+      "unclear": 13,
+      "total": 260,
+      "tourist_pressure": 0.85
+    },
+    {
+      "slug": "venice",
+      "name": "Venice",
+      "country": "Italy",
+      "bbox": [
+        12.28,
+        45.41,
+        12.36,
+        45.47
+      ],
+      "center": [
+        12.32,
+        45.44
+      ],
+      "local": 55,
+      "tourist": 344,
+      "unclear": 21,
+      "total": 420,
+      "tourist_pressure": 0.819
+    },
+    {
+      "slug": "santorini",
+      "name": "Santorini",
+      "country": "Greece",
+      "bbox": [
+        25.34,
+        36.33,
+        25.5,
+        36.47
+      ],
+      "center": [
+        25.42,
+        36.4
+      ],
+      "local": 51,
+      "tourist": 272,
+      "unclear": 17,
+      "total": 340,
+      "tourist_pressure": 0.8
+    },
+    {
+      "slug": "dubrovnik",
+      "name": "Dubrovnik",
+      "country": "Croatia",
+      "bbox": [
+        18.05,
+        42.62,
+        18.14,
+        42.68
+      ],
+      "center": [
+        18.095,
+        42.65
+      ],
+      "local": 57,
+      "tourist": 225,
+      "unclear": 18,
+      "total": 300,
+      "tourist_pressure": 0.75
+    },
+    {
+      "slug": "reykjavik",
+      "name": "Reykjavik",
+      "country": "Iceland",
+      "bbox": [
+        -22.05,
+        64.1,
+        -21.85,
+        64.19
+      ],
+      "center": [
+        -21.950000000000003,
+        64.145
+      ],
+      "local": 64,
+      "tourist": 176,
+      "unclear": 20,
+      "total": 260,
+      "tourist_pressure": 0.6769
+    },
+    {
+      "slug": "cusco",
+      "name": "Cusco",
+      "country": "Peru",
+      "bbox": [
+        -72.05,
+        -13.6,
+        -71.9,
+        -13.47
+      ],
+      "center": [
+        -71.975,
+        -13.535
+      ],
+      "local": 96,
+      "tourist": 180,
+      "unclear": 24,
+      "total": 300,
+      "tourist_pressure": 0.6
+    },
+    {
+      "slug": "kyoto",
+      "name": "Kyoto",
+      "country": "Japan",
+      "bbox": [
+        135.65,
+        34.95,
+        135.85,
+        35.08
+      ],
+      "center": [
+        135.75,
+        35.015
+      ],
+      "local": 140,
+      "tourist": 220,
+      "unclear": 40,
+      "total": 400,
+      "tourist_pressure": 0.55
+    },
+    {
+      "slug": "marrakech",
+      "name": "Marrakech",
+      "country": "Morocco",
+      "bbox": [
+        -8.05,
+        31.58,
+        -7.9,
+        31.68
+      ],
+      "center": [
+        -7.9750000000000005,
+        31.63
+      ],
+      "local": 140,
+      "tourist": 170,
+      "unclear": 30,
+      "total": 340,
+      "tourist_pressure": 0.5
+    },
+    {
+      "slug": "cape-town",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "bbox": [
+        18.35,
+        -34.0,
+        18.5,
+        -33.85
+      ],
+      "center": [
+        18.425,
+        -33.925
+      ],
+      "local": 176,
+      "tourist": 112,
+      "unclear": 32,
+      "total": 320,
+      "tourist_pressure": 0.35
+    }
+  ],
+  "demo": true
+}

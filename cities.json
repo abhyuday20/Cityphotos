@@ -1,0 +1,23 @@
+{
+  "_comment": "bbox = [min_lon, min_lat, max_lon, max_lat], roughly the historic/tourist core of each city. Refine with bboxfinder.com if you want tighter results. Add as many cities as you like — the pipeline just loops over this list.",
+  "cities": [
+    { "slug": "venice",       "name": "Venice",        "country": "Italy",       "bbox": [12.28, 45.41, 12.36, 45.47] },
+    { "slug": "las-vegas",    "name": "Las Vegas",     "country": "USA",         "bbox": [-115.20, 36.08, -115.10, 36.22] },
+    { "slug": "reykjavik",    "name": "Reykjavik",     "country": "Iceland",    "bbox": [-22.05, 64.10, -21.85, 64.19] },
+    { "slug": "kyoto",        "name": "Kyoto",         "country": "Japan",       "bbox": [135.65, 34.95, 135.85, 35.08] },
+    { "slug": "marrakech",    "name": "Marrakech",     "country": "Morocco",    "bbox": [-8.05, 31.58, -7.90, 31.68] },
+    { "slug": "dubrovnik",    "name": "Dubrovnik",     "country": "Croatia",    "bbox": [18.05, 42.62, 18.14, 42.68] },
+    { "slug": "santorini",    "name": "Santorini",     "country": "Greece",     "bbox": [25.34, 36.33, 25.50, 36.47] },
+    { "slug": "amsterdam",    "name": "Amsterdam",     "country": "Netherlands","bbox": [4.83, 52.33, 4.97, 52.40] },
+    { "slug": "prague",       "name": "Prague",        "country": "Czechia",    "bbox": [14.35, 50.03, 14.50, 50.13] },
+    { "slug": "barcelona",    "name": "Barcelona",     "country": "Spain",      "bbox": [2.09, 41.35, 2.23, 41.44] },
+    { "slug": "new-orleans",  "name": "New Orleans",   "country": "USA",        "bbox": [-90.15, 29.90, -89.99, 30.02] },
+    { "slug": "cairo-giza",   "name": "Cairo & Giza",  "country": "Egypt",      "bbox": [31.10, 29.95, 31.35, 30.15] },
+    { "slug": "bangkok",      "name": "Bangkok",       "country": "Thailand",   "bbox": [100.40, 13.65, 100.60, 13.85] },
+    { "slug": "cape-town",    "name": "Cape Town",     "country": "South Africa","bbox": [18.35, -34.00, 18.50, -33.85] },
+    { "slug": "rio",          "name": "Rio de Janeiro","country": "Brazil",     "bbox": [-43.30, -23.02, -43.05, -22.85] },
+    { "slug": "ubud",         "name": "Ubud, Bali",    "country": "Indonesia",  "bbox": [115.20, -8.60, 115.35, -8.45] },
+    { "slug": "cusco",        "name": "Cusco",         "country": "Peru",       "bbox": [-72.05, -13.60, -71.90, -13.47] },
+    { "slug": "petra",        "name": "Petra",         "country": "Jordan",     "bbox": [35.40, 30.28, 35.50, 30.38] }
+  ]
+}
