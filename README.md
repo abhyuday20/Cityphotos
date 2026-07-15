@@ -1,11 +1,6 @@
 # Tourist Pressure Atlas
 
-An interactive tool that classifies public geotagged photos as **local**,
-**tourist**, or **unclear** and maps them per city — generalizing the
-classification method behind Eric Fischer's 2010 "Locals and Tourists"
-Flickr photo set into a pipeline that runs on any city, with live stats
-instead of static images. Independent reimplementation — no images or
-data from the original set are used here.
+A tool that classifies public geotagged photos into pictures taken by locals, by tourists or as unclear depending on the code classification rules. i plan to run this for more indian cities and explore the possibilities of tourist visitations and redirect them to non-touristy places, somewhere like a local gem rather than a tourist trap.
 
 **Pipeline:** `fetch_flickr_data.py` → `classify.py` → `build_viewer.py` → one
 self-contained `dist/atlas.html` you can open directly or host anywhere static.
@@ -21,7 +16,7 @@ open dist/atlas.html           # (or just double-click it)
 
 ## Real data
 
-1. Get a free Flickr API key: https://www.flickr.com/services/apps/create/apply
+1. Free Flickr API key: https://www.flickr.com/services/apps/create/apply
    (the "non-commercial" key is instant — no approval wait)
 2. `export FLICKR_API_KEY=your_key_here`
 3. `python fetch_flickr_data.py` — pulls geotagged photos for every city in
@@ -39,13 +34,6 @@ open dist/atlas.html           # (or just double-click it)
    ```
 5. `python build_viewer.py` — bundles everything into `dist/atlas.html`.
 
-## Adding more cities
-
-Add entries to `cities.json` — just a slug, name, country, and a bounding
-box (`[min_lon, min_lat, max_lon, max_lat]`). Use bboxfinder.com to draw one
-visually. Re-run the pipeline; nothing else needs to change, the viewer
-picks up however many cities are in the manifest.
-
 ## Classification rule
 
 - **Local** — photographer's pictures in this city span 30+ days.
@@ -55,22 +43,6 @@ picks up however many cities are in the manifest.
 - **Unclear** — span under 30 days with no visibility into whether they
   live elsewhere. In simple mode this bucket also catches genuine tourists
   the pipeline can't yet verify — enhanced mode narrows it down.
-
-## Beyond Flickr
-
-Flickr's geotagged volume has declined a lot since 2010. If you want denser
-modern data, the same classification logic (group by user, look at date
-spans) works on any dataset with lat/lon + timestamp + user ID — e.g. the
-YFCC100M public dataset, Wikimedia Commons' geotagged categories, or
-Mapillary's API. Swapping the source only touches `fetch_flickr_data.py`;
-`classify.py` and the viewer don't care where the points came from.
-
-## Deploying for your resume
-
-`dist/atlas.html` is a single file with the data baked in — no backend,
-no build step for viewers. Drag it into a GitHub Pages repo, a Netlify
-drop, or a Vercel static deploy and you have a live link in under five
-minutes.
 
 ## Files
 
