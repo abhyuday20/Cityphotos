@@ -44,6 +44,8 @@ open dist/atlas.html           # (or just double-click it)
   live elsewhere. In simple mode this bucket also catches genuine tourists
   the pipeline can't yet verify — enhanced mode narrows it down.
 
+
+
 ## Files
 
 | File | Purpose |
